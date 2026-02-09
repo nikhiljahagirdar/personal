@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --background: 230 55% 12%;
+  --foreground: 210 40% 98%;
+  --card: 230 45% 16%;
+  --card-foreground: 210 40% 98%;
+  --muted: 230 30% 24%;
+  --muted-foreground: 215 20% 75%;
+  --border: 230 30% 28%;
+  --primary: 266 92% 65%;
+  --primary-foreground: 220 40% 98%;
+  --secondary: 220 90% 60%;
+  --secondary-foreground: 220 40% 98%;
+  --accent: 280 80% 60%;
+  --accent-foreground: 220 40% 98%;
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+@keyframes bg-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@keyframes name-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-name {
+  background-image: linear-gradient(
+    90deg,
+    #f472b6,
+    #a855f7,
+    #60a5fa,
+    #22d3ee,
+    #f472b6
+  );
+  background-size: 300% 300%;
+  animation: name-shift 10s ease infinite;
+}
+
+.animated-pill {
+  background-image: linear-gradient(
+    120deg,
+    rgba(167, 139, 250, 0.4),
+    rgba(96, 165, 250, 0.45),
+    rgba(34, 211, 238, 0.4),
+    rgba(167, 139, 250, 0.4)
+  );
+  background-size: 200% 200%;
+  animation: bg-pan 8s linear infinite;
+}
