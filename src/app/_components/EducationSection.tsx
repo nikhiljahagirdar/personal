@@ -19,7 +19,7 @@ export default function EducationSection() {
   const { education, certifications } = cvData;
 
   return (
-    <section className="relative mx-auto max-w-6xl px-6 pb-20">
+    <section className="relative mx-auto max-w-6xl px-6 pb-20 pt-10 sm:pt-12">
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -35,11 +35,11 @@ export default function EducationSection() {
           <div className="mt-5 space-y-4">
             {education.map((item) => (
               <div key={item.degree} className="rounded-2xl bg-white/5 p-4">
-                <p className="text-sm text-indigo-200/80">{item.year}</p>
+                <p className="text-base text-indigo-200/80">{item.year}</p>
                 <p className="text-base font-semibold text-white">
                   {item.degree}
                 </p>
-                <p className="text-sm text-indigo-200/70">
+                <p className="text-base text-indigo-200/70">
                   {item.institution}
                 </p>
               </div>
@@ -55,7 +55,7 @@ export default function EducationSection() {
           <div className="mt-5 space-y-3">
             {certifications.map((item) => (
               <div key={item} className="rounded-2xl bg-indigo-500/10 p-4">
-                <p className="text-sm text-indigo-100">{item}</p>
+                <p className="text-base text-indigo-100">{item}</p>
               </div>
             ))}
           </div>
@@ -64,3 +64,5 @@ export default function EducationSection() {
     </section>
   );
 }
+
+

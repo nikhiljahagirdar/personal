@@ -19,7 +19,7 @@ export default function Hero() {
   const { personalInformation, headline, profileSummary } = cvData;
 
   return (
-    <section className="relative mx-auto flex min-h-[85vh] max-w-6xl flex-col justify-center gap-10 px-6 pb-16 pt-16">
+    <section className="relative mx-auto flex min-h-[85vh] max-w-6xl flex-col justify-center gap-10 px-6 pb-16 pt-24 sm:pt-28">
       <motion.div
         initial="hidden"
         animate="visible"
@@ -29,7 +29,7 @@ export default function Hero() {
         <motion.div variants={fadeUp} className="inline-flex items-center gap-3">
           <span className="h-2.5 w-2.5 rounded-full bg-gradient-to-r from-indigo-400 to-violet-400 shadow-[0_0_20px_rgba(129,140,248,0.9)]" />
           <span className="text-sm uppercase tracking-[0.35em] text-indigo-200/80">
-            Portfolio
+            Solution Architecture
           </span>
         </motion.div>
 
@@ -38,9 +38,6 @@ export default function Hero() {
           className="font-heading text-4xl leading-tight text-white sm:text-5xl lg:text-6xl"
         >
           <span className="block text-transparent bg-clip-text animated-name">
-            {personalInformation.fullName}
-          </span>
-          <span className="block text-xl font-semibold text-indigo-200/80 sm:text-2xl lg:text-3xl">
             {headline}
           </span>
         </motion.h1>

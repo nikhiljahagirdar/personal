@@ -19,7 +19,7 @@ export default function CoreOverviewSection() {
   const { personalInformation, coreCompetencies } = cvData;
 
   return (
-    <section className="relative mx-auto max-w-6xl space-y-10 px-6 pb-20">
+    <section className="relative mx-auto max-w-6xl space-y-10 px-6 pb-20 pt-10 sm:pt-12">
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -36,7 +36,7 @@ export default function CoreOverviewSection() {
             {coreCompetencies.map((item) => (
               <span
                 key={item}
-                className="rounded-full border border-violet-400/40 bg-violet-500/10 px-4 py-2 text-sm text-violet-100"
+                className="rounded-full border border-violet-400/40 bg-violet-500/10 px-4 py-2 text-base text-violet-100"
               >
                 {item}
               </span>
@@ -49,7 +49,7 @@ export default function CoreOverviewSection() {
           className="rounded-[28px] border border-indigo-500/30 bg-gradient-to-br from-indigo-900/40 via-indigo-900/60 to-blue-900/40 p-8 shadow-[0_20px_60px_rgba(30,64,175,0.35)]"
         >
           <h2 className="font-heading text-2xl text-white">Quick Facts</h2>
-          <div className="mt-6 space-y-4 text-sm text-indigo-100/80">
+          <div className="mt-6 space-y-4 text-base text-indigo-100/80">
             <div className="flex items-center justify-between">
               <span>Visa</span>
               <span className="font-semibold text-indigo-100">
@@ -80,3 +80,4 @@ export default function CoreOverviewSection() {
     </section>
   );
 }
+

@@ -35,7 +35,7 @@ const tools = [
 
 export default function ToolsSection() {
   return (
-    <section className="relative mx-auto max-w-6xl px-6 pb-20">
+    <section className="relative mx-auto max-w-6xl px-6 pb-20 pt-10 sm:pt-12">
       <motion.div
         initial="hidden"
         whileInView="visible"
@@ -44,7 +44,7 @@ export default function ToolsSection() {
         className="space-y-8"
       >
         <motion.div variants={fadeUp}>
-          <p className="text-sm uppercase tracking-[0.35em] text-indigo-300/80">
+          <p className="text-base uppercase tracking-[0.35em] text-indigo-300/80">
             Tools
           </p>
           <h2 className="font-heading text-3xl text-white">
@@ -65,7 +65,7 @@ export default function ToolsSection() {
                 {tool.items.map((item) => (
                   <span
                     key={item}
-                    className="rounded-full border border-indigo-300/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-100"
+                    className="rounded-full border border-indigo-300/30 bg-indigo-500/10 px-3 py-1 text-sm font-medium text-indigo-100"
                   >
                     {item}
                   </span>
@@ -78,3 +78,5 @@ export default function ToolsSection() {
     </section>
   );
 }
+
+

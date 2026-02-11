@@ -11,7 +11,7 @@ const CoreOverviewSection = dynamic(
 
 export default function HomePage() {
   return (
-    <SiteShell>
+    <SiteShell showHero>
       <div id="content" className="scroll-mt-28">
         <CoreOverviewSection />
       </div>

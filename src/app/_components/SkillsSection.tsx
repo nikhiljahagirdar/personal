@@ -19,7 +19,7 @@ export default function SkillsSection() {
   const { technicalSkills } = cvData;
 
   return (
-    <section className="relative mx-auto max-w-6xl px-6 pb-20">
+    <section className="relative mx-auto max-w-6xl px-6 pb-20 pt-10 sm:pt-12">
       <motion.div
         initial="visible"
         animate="visible"
@@ -28,7 +28,7 @@ export default function SkillsSection() {
       >
         <motion.div variants={fadeUp} className="flex items-end justify-between">
           <div>
-            <p className="text-sm uppercase tracking-[0.35em] text-indigo-300/80">
+            <p className="text-base uppercase tracking-[0.35em] text-indigo-300/80">
               Skills
             </p>
             <h2 className="font-heading text-3xl text-white">
@@ -51,7 +51,7 @@ export default function SkillsSection() {
                 {skills.map((skill) => (
                   <span
                     key={skill}
-                    className="rounded-full border border-indigo-400/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-100"
+                    className="rounded-full border border-indigo-400/30 bg-indigo-500/10 px-3 py-1 text-sm font-medium text-indigo-100"
                   >
                     {skill}
                   </span>
@@ -64,3 +64,5 @@ export default function SkillsSection() {
     </section>
   );
 }
+
+

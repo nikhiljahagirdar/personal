@@ -13,8 +13,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Nikhil Jahagirdar | Solution Architect",
-  description: "Enterprise Solution Architect portfolio and timeline.",
+  title: "Solution Architect | SaaS Revenue Systems",
+  description: "Enterprise solution architecture, products, tools, and timeline.",
 };
 
 export default function RootLayout({

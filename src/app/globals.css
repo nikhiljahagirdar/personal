@@ -36,6 +36,38 @@ body {
   }
 }
 
+@keyframes pill-glow {
+  0% {
+    box-shadow: 0 0 12px rgba(236, 72, 153, 0.35), 0 0 20px rgba(56, 189, 248, 0.25);
+    transform: translateY(0);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.6), 0 0 34px rgba(56, 189, 248, 0.5);
+    transform: translateY(-1px);
+  }
+  100% {
+    box-shadow: 0 0 12px rgba(236, 72, 153, 0.35), 0 0 20px rgba(56, 189, 248, 0.25);
+    transform: translateY(0);
+  }
+}
+
+@keyframes pill-shine {
+  0% {
+    transform: translateX(-160%) skewX(-20deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.5;
+  }
+  55% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(180%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
 @keyframes name-shift {
   0% {
     background-position: 0% 50%;
@@ -62,13 +94,36 @@ body {
 }
 
 .animated-pill {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   background-image: linear-gradient(
-    120deg,
-    rgba(167, 139, 250, 0.4),
-    rgba(96, 165, 250, 0.45),
-    rgba(34, 211, 238, 0.4),
-    rgba(167, 139, 250, 0.4)
+    110deg,
+    rgba(236, 72, 153, 0.6),
+    rgba(168, 85, 247, 0.62),
+    rgba(59, 130, 246, 0.62),
+    rgba(34, 211, 238, 0.62),
+    rgba(16, 185, 129, 0.56),
+    rgba(236, 72, 153, 0.6)
   );
-  background-size: 200% 200%;
-  animation: bg-pan 8s linear infinite;
+  background-size: 320% 320%;
+  animation: bg-pan 6s linear infinite, pill-glow 2.6s ease-in-out infinite;
+}
+
+.animated-pill::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  left: -40%;
+  width: 38%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.5),
+    rgba(255, 255, 255, 0)
+  );
+  filter: blur(1px);
+  animation: pill-shine 3.2s ease-in-out infinite;
+  pointer-events: none;
 }

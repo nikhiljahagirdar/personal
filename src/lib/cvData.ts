@@ -3,7 +3,7 @@ export const cvData = {
     "fullName": "Nikhil Jahagirdar",
     "phone": "+91-9900579940",
     "location": "India",
-    "email": "nikhil_jahagirdar@yahoo.co.in",
+    "email": "contactus@nikhiljahagirdar.com",
     "visa": {
       "type": "US Business Visa B1",
       "validUntil": "August 2028"
@@ -103,7 +103,7 @@ export const cvData = {
       "company": "Emirates NBD (ENBD)",
       "location": "Dubai",
       "role": "Solution Architect",
-      "duration": "2023 - Present",
+      "duration": "2023 - 2025",
       "responsibilities": [
         "Designed enterprise banking architecture aligned with digital transformation initiatives",
         "Led API-first microservices strategy for banking platforms",
