@@ -29,7 +29,7 @@ export default function CoreOverviewSection() {
       >
         <motion.div
           variants={fadeUp}
-          className="rounded-[28px] border border-indigo-500/30 bg-gradient-to-br from-indigo-900/40 via-indigo-900/60 to-blue-900/40 p-8 shadow-[0_20px_60px_rgba(30,64,175,0.35)]"
+          className="rounded-[28px] border border-indigo-500/30 bg-linear-to-br from-indigo-900/40 via-indigo-900/60 to-blue-900/40 p-8 shadow-[0_20px_60px_rgba(30,64,175,0.35)]"
         >
           <h2 className="font-heading text-2xl text-white">Core Competencies</h2>
           <div className="mt-6 flex flex-wrap gap-3">

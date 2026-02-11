@@ -44,7 +44,7 @@ export default function ContactSection() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
         variants={fadeUp}
-        className="rounded-[32px] border border-indigo-400/30 bg-gradient-to-r from-indigo-500/10 via-violet-500/15 to-blue-500/10 p-10"
+        className="rounded-[32px] border border-indigo-400/30 bg-linear-to-r from-indigo-500/10 via-violet-500/15 to-blue-500/10 p-10"
       >
         <div className="grid gap-8 lg:grid-cols-[1.1fr_1fr]">
           <div>
@@ -115,7 +115,7 @@ export default function ContactSection() {
             </div>
             <button
               type="submit"
-              className="w-full rounded-full bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400 px-6 py-3 text-base font-semibold uppercase tracking-[0.3em] text-white shadow-[0_0_30px_rgba(99,102,241,0.6)] transition hover:translate-y-[-1px]"
+              className="w-full rounded-full bg-linear-to-r from-violet-500 via-indigo-500 to-cyan-400 px-6 py-3 text-base font-semibold uppercase tracking-[0.3em] text-white shadow-[0_0_30px_rgba(99,102,241,0.6)] transition hover:translate-y-[-1px]"
             >
               Send Message
             </button>

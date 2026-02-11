@@ -27,7 +27,7 @@ export default function Hero() {
         className="flex flex-col gap-6"
       >
         <motion.div variants={fadeUp} className="inline-flex items-center gap-3">
-          <span className="h-2.5 w-2.5 rounded-full bg-gradient-to-r from-indigo-400 to-violet-400 shadow-[0_0_20px_rgba(129,140,248,0.9)]" />
+          <span className="h-2.5 w-2.5 rounded-full bg-linear-to-r from-indigo-400 to-violet-400 shadow-[0_0_20px_rgba(129,140,248,0.9)]" />
           <span className="text-sm uppercase tracking-[0.35em] text-indigo-200/80">
             Solution Architecture
           </span>
@@ -62,7 +62,7 @@ export default function Hero() {
           <span className="rounded-full border border-indigo-400/40 bg-indigo-500/10 px-4 py-2">
             {personalInformation.phone}
           </span>
-          <span className="rounded-full border border-indigo-300/30 bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400 bg-[length:200%_200%] px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-slate-50 shadow-[0_0_25px_rgba(99,102,241,0.6)] animate-[bg-pan_8s_linear_infinite]">
+          <span className="rounded-full border border-indigo-300/30 bg-linear-to-r from-violet-500 via-indigo-500 to-cyan-400 bg-[length:200%_200%] px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-slate-50 shadow-[0_0_25px_rgba(99,102,241,0.6)] animate-[bg-pan_8s_linear_infinite]">
             Payment Gateways: Razorpay + Stripe
           </span>
         </motion.div>

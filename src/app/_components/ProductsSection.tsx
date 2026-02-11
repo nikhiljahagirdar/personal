@@ -1,5 +1,5 @@
 "use client";
-
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 const fadeUp = {
@@ -180,13 +180,13 @@ export default function ProductsSection() {
     <section className="relative mx-auto max-w-6xl overflow-hidden px-6 pb-20 pt-10 sm:pt-12">
       <motion.div
         aria-hidden
-        className="pointer-events-none absolute -left-28 top-10 h-56 w-56 rounded-full bg-gradient-to-r from-cyan-500/35 to-blue-500/25 blur-3xl"
+        className="pointer-events-none absolute -left-28 top-10 h-56 w-56 rounded-full bg-linear-to-r from-cyan-500/35 to-blue-500/25 blur-3xl"
         animate={{ x: [0, 35, -12], y: [0, -30, 18], scale: [1, 1.1, 0.95] }}
         transition={blobTransition}
       />
       <motion.div
         aria-hidden
-        className="pointer-events-none absolute right-0 top-44 h-64 w-64 rounded-full bg-gradient-to-r from-emerald-500/25 to-fuchsia-500/20 blur-3xl"
+        className="pointer-events-none absolute right-0 top-44 h-64 w-64 rounded-full bg-linear-to-r from-emerald-500/25 to-fuchsia-500/20 blur-3xl"
         animate={{ x: [0, -40, 15], y: [0, 20, -18], scale: [1, 1.12, 0.96] }}
         transition={{ ...blobTransition, duration: 14 }}
       />
@@ -199,16 +199,16 @@ export default function ProductsSection() {
       >
         <motion.div
           variants={fadeUp}
-          className="rounded-[30px] border border-white/20 bg-gradient-to-br from-slate-900/80 via-indigo-900/60 to-cyan-900/40 p-7 shadow-[0_22px_60px_rgba(12,74,110,0.35)]"
+          className="rounded-[30px] border border-white/20 bg-linear-to-br from-slate-900/80 via-indigo-900/60 to-cyan-900/40 p-7 shadow-[0_22px_60px_rgba(12,74,110,0.35)]"
         >
-          <a
+          <Link
             href="https://stripe-solo.nikhiljahagirdar.com/auth/login"
             target="_blank"
             rel="noreferrer"
-            className="mb-5 inline-flex items-center justify-center rounded-full border border-white/30 bg-gradient-to-r from-fuchsia-500 via-violet-500 to-cyan-400 px-6 py-2 text-sm font-semibold uppercase tracking-[0.3em] text-white shadow-[0_0_30px_rgba(217,70,239,0.45)] transition hover:translate-y-[-1px]"
+            className="mb-5 inline-flex items-center justify-center rounded-full border border-white/30 bg-linear-to-r from-fuchsia-500 via-violet-500 to-cyan-400 px-6 py-2 text-sm font-semibold uppercase tracking-[0.3em] text-white shadow-[0_0_30px_rgba(217,70,239,0.45)] transition hover:translate-y-[-1px]"
           >
             Book Strategy Call
-          </a>
+          </Link>
           <p className="text-sm uppercase tracking-[0.28em] text-cyan-200/80">
             Stripe Sync and Revenue Intelligence Platform
           </p>
@@ -334,7 +334,7 @@ export default function ProductsSection() {
 
         <motion.div
           variants={fadeUp}
-          className="rounded-[28px] border border-violet-300/30 bg-gradient-to-r from-violet-900/35 via-fuchsia-900/20 to-sky-900/20 p-7"
+          className="rounded-[28px] border border-violet-300/30 bg-linear-to-r from-violet-900/35 via-fuchsia-900/20 to-sky-900/20 p-7"
         >
           <p className="text-sm uppercase tracking-[0.28em] text-violet-200/80">
             What Makes This Different
@@ -472,5 +472,4 @@ export default function ProductsSection() {
     </section>
   );
 }
-
 

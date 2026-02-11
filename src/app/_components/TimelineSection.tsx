@@ -30,7 +30,7 @@ export default function TimelineSection() {
           <p className="text-base uppercase tracking-[0.35em] text-indigo-300/80">
             Timeline
           </p>
-          <h2 className="font-heading text-3xl text-transparent bg-gradient-to-r from-violet-200 via-indigo-200 to-cyan-200 bg-clip-text">
+          <h2 className="font-heading text-3xl text-transparent bg-linear-to-r from-violet-200 via-indigo-200 to-cyan-200 bg-clip-text">
             Experience Journey
           </h2>
         </div>
