@@ -42,7 +42,7 @@ export default function HomePage() {
     const message = String(data.get("message") || "");
     const subject = encodeURIComponent("Portfolio enquiry from " + name);
     const body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + message);
-    window.location.href = "mailto:nikhil.jahagirdar@gmail.com?subject=" + subject + "&body=" + body;
+    window.location.href = "mailto:contactus@nikhiljahagirdar.com?subject=" + subject + "&body=" + body;
   }
 
   const closeMenu = () => setMenuOpen(false);
@@ -62,8 +62,8 @@ export default function HomePage() {
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot" /> OPEN TO SELECT OPPORTUNITIES <span className="eyebrow-line" /></div>
           <h1>I architect<br />and build <span className="gradient-text">software<br className="desktop-break" /> that scales.</span></h1>
-          <p className="hero-lede">I’m Nikhil — a Full Stack Engineer and Solution Architect shaping cloud-native platforms, intelligent products and dependable digital experiences.</p>
-          <div className="hero-actions"><a className="button button-primary" href="#work">Explore selected work <span>↘</span></a><a className="button button-quiet" href="mailto:nikhil.jahagirdar@gmail.com">Let’s talk <span>↗</span></a></div>
+          <p className="hero-lede">I’m Nikhil — an Enterprise Solution Architect and Full Stack Engineer shaping cloud-native platforms, intelligent products and dependable digital experiences.</p>
+          <div className="hero-actions"><a className="button button-primary" href="#work">Explore selected work <span>↘</span></a><a className="button button-quiet" href="mailto:contactus@nikhiljahagirdar.com">Let’s talk <span>↗</span></a></div>
           <div className="hero-meta"><span>BASED IN BENGALURU, INDIA</span><span className="meta-separator">/</span><span>AVAILABLE FOR REMOTE & GLOBAL WORK</span></div>
         </div>
         <div className="hero-art" aria-label="Abstract architectural digital artwork">
@@ -87,7 +87,7 @@ export default function HomePage() {
       </section>
 
       <section className="about-section" id="about"><div className="section-wrap about-layout">
-        <div className="about-title"><div className="eyebrow">02 / THE APPROACH</div><h2>Engineering<br />with <span className="gradient-text">intent.</span></h2><p className="about-statement">Good software is more than code. It is clear thinking, sound architecture and thoughtful execution — built around the people who use it.</p><a className="text-link" href="mailto:nikhil.jahagirdar@gmail.com">Start a conversation ↗</a></div>
+        <div className="about-title"><div className="eyebrow">02 / THE APPROACH</div><h2>Engineering<br />with <span className="gradient-text">intent.</span></h2><p className="about-statement">Good software is more than code. It is clear thinking, sound architecture and thoughtful execution — built around the people who use it.</p><a className="text-link" href="mailto:contactus@nikhiljahagirdar.com">Start a conversation ↗</a></div>
         <div className="about-detail"><div className="about-note"><span className="note-index">A.</span><div><h3>Think in systems</h3><p>Translate complex requirements into pragmatic architecture, clear boundaries, secure integrations and systems that can evolve.</p></div></div><div className="about-note"><span className="note-index">B.</span><div><h3>Build end to end</h3><p>Stay hands-on across interfaces, APIs, data models, cloud infrastructure, automation and production readiness.</p></div></div><div className="about-note"><span className="note-index">C.</span><div><h3>Make technology useful</h3><p>Apply AI, automation and modern platforms where they solve real problems — not just because they are new.</p></div></div></div>
       </div></section>
 
@@ -95,7 +95,7 @@ export default function HomePage() {
 
       <section className="experience-section" id="experience"><div className="section-wrap"><div className="section-heading"><div><div className="eyebrow">04 / EXPERIENCE</div><h2>Experience that<br /><span className="muted-heading">connects the dots.</span></h2></div><p>More than two decades building software — combining hands-on engineering with architecture, delivery leadership and product thinking.</p></div><div className="timeline">{career.map((item, index) => <div className="timeline-item" key={item.company}><span className="timeline-index">0{index + 1}</span><div className="timeline-main"><h3>{item.role}</h3><span className="timeline-company">{item.company}</span><p>{item.detail}</p></div><span className="timeline-date">{item.date}</span></div>)}</div></div></section>
 
-      <section className="contact-section section-wrap" id="contact"><div className="contact-card"><div className="contact-copy"><div className="eyebrow">05 / GET IN TOUCH</div><h2>Have a challenge<br />worth <span className="gradient-text">solving?</span></h2><p>Whether you’re building a product, modernizing a platform or exploring an architecture challenge, I’d be glad to hear from you.</p><div className="contact-details"><a href="mailto:nikhil.jahagirdar@gmail.com">nikhil.jahagirdar@gmail.com ↗</a><a href="tel:+919900579940">+91 99005 79940</a><span>Bengaluru, India · Open to remote</span></div><div className="contact-social"><a href="https://github.com/nikhiljahagirdar" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="/Nikhil-Jahagirdar-Resume.txt" download>DOWNLOAD RÉSUMÉ ↓</a></div></div>
+      <section className="contact-section section-wrap" id="contact"><div className="contact-card"><div className="contact-copy"><div className="eyebrow">05 / GET IN TOUCH</div><h2>Have a challenge<br />worth <span className="gradient-text">solving?</span></h2><p>Whether you’re building a product, modernizing a platform or exploring an architecture challenge, I’d be glad to hear from you.</p><div className="contact-details"><a href="mailto:contactus@nikhiljahagirdar.com">contactus@nikhiljahagirdar.com ↗</a><a href="tel:+919900579940">+91 99005 79940</a><span>Bengaluru, India · Open to remote</span></div><div className="contact-social"><a href="https://github.com/nikhiljahagirdar" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="/Nikhil-Jahagirdar-Resume.txt" download>DOWNLOAD RÉSUMÉ ↓</a></div></div>
         <form className="contact-form" onSubmit={sendMessage}><div className="form-intro">SEND A MESSAGE <span>— I’LL GET BACK TO YOU</span></div><label>Your name<input name="name" placeholder="How should I address you?" required /></label><label>Email address<input name="email" type="email" placeholder="you@company.com" required /></label><label>What would you like to discuss?<textarea name="message" rows={4} placeholder="Tell me a little about your project or opportunity..." required /></label><button className="button button-primary form-submit" type="submit">Compose email <span>↗</span></button><p className="form-note">This opens your email app with the message pre-filled. No data is stored on this site.</p></form>
       </div></section>
 
