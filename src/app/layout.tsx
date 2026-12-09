@@ -73,7 +73,6 @@ const personSchema = {
   "@type": "Person",
   name: "Nikhil Jahagirdar",
   url: siteUrl,
-  image: `${siteUrl}/profile.jpg`,
   jobTitle: "Enterprise Solution Architect and Full Stack Engineer",
   description:
     "Enterprise Solution Architect with 18+ years of experience in cloud-native platforms, SaaS architecture, full-stack engineering, DevSecOps and Generative AI.",
