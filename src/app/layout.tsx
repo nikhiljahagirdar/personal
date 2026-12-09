@@ -8,11 +8,11 @@ const manrope = Manrope({ subsets: ["latin"], variable: "--font-sans" });
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Nikhil Jahagirdar | Solution Architect & Full Stack Engineer",
+    default: "Nikhil Jahagirdar | Node.js Architect & Solution Architect",
     template: "%s | Nikhil Jahagirdar",
   },
   description:
-    "Nikhil Jahagirdar is an Node.js Architect and Solution Architect with 20+ years of experience in cloud architecture, SaaS platforms, Node.js, React, .NET, DevSecOps and Generative AI.",
+    "Nikhil Jahagirdar is a Node.js Architect and Solution Architect with 20+ years of experience in cloud architecture, SaaS platforms, Node.js, React, .NET, DevSecOps and Generative AI.",
   applicationName: "Nikhil Jahagirdar — Portfolio",
   authors: [{ name: "Nikhil Jahagirdar", url: siteUrl }],
   creator: "Nikhil Jahagirdar",
@@ -75,7 +75,7 @@ const personSchema = {
   "@type": "Person",
   name: "Nikhil Jahagirdar",
   url: siteUrl,
-  jobTitle: "Enterprise Solution Architect and Full Stack Engineer",
+  jobTitle: "Node.js Architect and Solution Architect",
   description:
     "Node.js Architect and Solution Architect with 20+ years of experience in cloud-native platforms, SaaS architecture, full-stack engineering, DevSecOps and Generative AI.",
   email: "mailto:nikhil.jahagirdar@gmail.com",
