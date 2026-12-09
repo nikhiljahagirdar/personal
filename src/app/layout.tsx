@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Nikhil Jahagirdar",
   },
   description:
-    "Nikhil Jahagirdar is an Enterprise Solution Architect and Full Stack Engineer with 18+ years of experience in cloud architecture, SaaS platforms, Node.js, React, .NET, DevSecOps and Generative AI.",
+    "Nikhil Jahagirdar is an Node.js Architect and Solution Architect with 20+ years of experience in cloud architecture, SaaS platforms, Node.js, React, .NET, DevSecOps and Generative AI.",
   applicationName: "Nikhil Jahagirdar — Portfolio",
   authors: [{ name: "Nikhil Jahagirdar", url: siteUrl }],
   creator: "Nikhil Jahagirdar",
@@ -23,6 +23,8 @@ export const metadata: Metadata = {
     "Nikhil Jahagirdar Solution Architect",
     "Enterprise Solution Architect",
     "Solution Architect India",
+    "Node.js Architect",
+    "Cloud-Native Engineering",
     "Full Stack Engineer",
     "Software Architect",
     "Cloud Architect",
@@ -75,8 +77,8 @@ const personSchema = {
   url: siteUrl,
   jobTitle: "Enterprise Solution Architect and Full Stack Engineer",
   description:
-    "Enterprise Solution Architect with 18+ years of experience in cloud-native platforms, SaaS architecture, full-stack engineering, DevSecOps and Generative AI.",
-  email: "mailto:contactus@nikhiljahagirdar.com",
+    "Node.js Architect and Solution Architect with 20+ years of experience in cloud-native platforms, SaaS architecture, full-stack engineering, DevSecOps and Generative AI.",
+  email: "mailto:nikhil.jahagirdar@gmail.com",
   address: {
     "@type": "PostalAddress",
     addressCountry: "IN",
