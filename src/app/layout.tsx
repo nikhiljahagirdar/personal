@@ -7,20 +7,14 @@ const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-headin
 
 export const metadata: Metadata = {
   title: "Nikhil Jahagirdar | Enterprise Solution Architect & Full Stack Engineer",
-  description: "Enterprise Solution Architect with 18+ years of experience building cloud-native platforms, SaaS products and AI-enabled applications.",
+  description: "Nikhil Jahagirdar — Enterprise Solution Architect with 18+ years building cloud-native platforms, SaaS products and AI-enabled applications.",
   openGraph: {
-    title: "Nikhil Jahagirdar | Enterprise Solution Architect",
-    description: "Cloud-native architecture, SaaS product engineering, AI and DevSecOps.",
-    type: "website",
-  },
+    title: "Nikhil Jahagirdar | Solution Architect & Full Stack Engineer",
+    description: "Enterprise architecture, SaaS product engineering, AI and cloud-native systems.",
+    type: "website"
+  }
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <html lang="en">
-      <body className={`${manrope.variable} ${playfair.variable} antialiased`}>
-        {children}
-      </body>
-    </html>
-  );
+  return <html lang="en"><body className={`${manrope.variable} ${playfair.variable} antialiased`}>{children}</body></html>;
 }
