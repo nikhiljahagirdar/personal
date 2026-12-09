@@ -1,208 +1,260 @@
 export const cvData = {
-  "personalInformation": {
-    "fullName": "Nikhil Jahagirdar",
-    "phone": "+91-9900579940",
-    "location": "India",
-    "email": "contactus@nikhiljahagirdar.com",
-    "visa": {
-      "type": "US Business Visa B1",
-      "validUntil": "August 2028"
-    }
+  personalInformation: {
+    fullName: "Nikhil Jahagirdar",
+    phone: "+91 99005 79940",
+    location: "Bengaluru, India",
+    email: "nikhil.jahagirdar@gmail.com",
   },
-  "headline": "Enterprise Solution Architect | SaaS Revenue Systems Builder | Cloud & DevSecOps Leader",
-  "profileSummary": "Enterprise Solution Architect with 18+ years of experience delivering secure, scalable, cloud-native platforms across US, EMEA, and APAC regions. Specialized in microservices, API-first systems, SaaS architecture, Stripe analytics systems, AI chatbots, DevSecOps, and enterprise digital transformation. Proven leader managing 30+ engineers and contributing to multi-million-euro RFPs.",
-  "coreCompetencies": [
-    "Enterprise Architecture",
-    "Cloud-Native Microservices",
-    "API Design & Integration",
-    "SaaS Platform Engineering",
-    "Revenue Analytics Systems",
-    "DevOps & DevSecOps",
-    "Security-First Architecture (OWASP)",
-    "Stakeholder & Executive Engagement",
-    "Program & Delivery Leadership"
+  headline: "Node.js Architect | Solution Architect | Cloud-Native Engineering",
+  profileSummary:
+    "Solution Architect and Full Stack Engineer with 20+ years of software engineering experience across enterprise application architecture, modernization, API design, cloud-native platforms, and technical leadership. Hands-on experience with Node.js, TypeScript, Express.js/NestJS, REST APIs, GraphQL, microservices, distributed systems, event-driven integration, and multi-tenant SaaS patterns. Experienced with Azure and AWS environments, Docker, Kubernetes/AKS, CI/CD, Infrastructure as Code, PostgreSQL, SQL Server, MongoDB, Redis, Kafka, and RabbitMQ. Background also includes .NET/.NET Core, C#, and Java/Spring Boot. Focused on secure, maintainable systems, production reliability, performance optimization, architecture governance, and engineering team enablement.",
+  coreCompetencies: [
+    "Solution Architecture",
+    "Cloud-Native Architecture",
+    "Microservices",
+    "Distributed Systems",
+    "Event-Driven Architecture",
+    "Multi-Tenant SaaS",
+    "High Availability & Fault Tolerance",
+    "Scalability & Performance",
+    "Clean Architecture",
+    "Domain-Driven Design (DDD)",
+    "SOLID & Design Patterns",
+    "API Governance",
+    "Technical Leadership",
   ],
-  "technicalSkills": {
-    "cloud": ["Azure", "AWS", "Hybrid Cloud Architecture"],
-    "backend": [
+  technicalSkills: {
+    cloud: [
+      "Microsoft Azure",
+      "Azure App Services",
+      "Azure Functions",
+      "Azure Kubernetes Service (AKS)",
+      "AWS",
+      "Hybrid Cloud",
+    ],
+    backend: [
       "Node.js",
-      "Fastify",
-      "Express",
+      "TypeScript",
+      "Express.js",
       "NestJS",
-      "LoopBack",
-      "SailsJS",
+      "REST APIs",
+      "GraphQL",
+      "API Versioning",
+      "OAuth2",
+      "JWT",
+      "SAML",
+      "MFA",
+      ".NET",
+      ".NET Core",
+      "C#",
       "Java",
       "Spring Boot",
-      ".NET 7",
-      ".NET Core",
-      "ASP.NET MVC",
-      "C#"
+      "Python",
     ],
-    "frontend": [
-      "React",
-      "TypeScript",
-      "JavaScript",
-      "D3.js",
+    frontend: [
+      "React.js",
+      "Next.js",
+      "JavaScript / ES6",
+      "Redux",
+      "Vite",
+      "Angular",
+      "React Native",
       "HTML",
-      "CSS"
+      "CSS",
     ],
-    "databases": [
-      "SQL Server",
-      "Oracle",
+    databases: [
       "PostgreSQL",
+      "SQL Server",
       "MongoDB",
-      "Cassandra",
-      "Couchbase",
-      "CockroachDB"
+      "Redis",
+      "Kafka",
+      "RabbitMQ",
+      "Azure Service Bus",
+      "AWS SQS",
+      "Data Modeling",
+      "Query Optimization",
+      "Caching",
     ],
-    "aiAndAutomation": [
-      "AI Chatbots",
-      "Generative AI",
-      "LLM Integrations",
-      "Microsoft Bot Framework",
-      "Dialogflow",
-      "LUIS",
-      "Automation Workflows"
+    aiAndAutomation: [
+      "Multi-Tenant SaaS Patterns",
+      "Event-Driven Integration",
+      "Distributed Systems",
+      "Secure API Integration",
+      "Authentication & Authorization",
+      "Automated Testing",
     ],
-    "analytics": [
-      "Stripe Revenue Analytics",
-      "MRR & Subscription Intelligence",
-      "Business Intelligence Systems",
-      "Data Visualization"
+    analytics: [
+      "Architecture Governance",
+      "Technical Planning",
+      "Legacy Modernization",
+      "Engineering Mentoring",
+      "Production Reliability",
+      "Performance Optimization",
     ],
-    "security": [
-      "OWASP Principles",
-      "Cloud Security Architecture",
-      "IAM"
+    security: [
+      "OWASP-Aware Secure Development",
+      "Secrets Management",
+      "OAuth2",
+      "JWT",
+      "SAML",
+      "MFA",
+      "Secure API Integration",
     ],
-    "devops": [
-      "CI/CD Pipelines",
-      "Containerization",
-      "Infrastructure Automation",
-      "Monitoring & Observability"
-    ]
+    devops: [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "ARM Templates",
+      "Azure DevOps",
+      "GitHub Actions",
+      "Jenkins",
+      "CI/CD",
+      "Infrastructure as Code",
+      "Logging & Monitoring",
+      "Production Troubleshooting",
+    ],
   },
-  "certifications": [
-    "Product Owner Accredited Certification - International Scrum Institute",
-    "Scrum Master Accredited Certification - International Scrum Institute"
+  architectureHighlights: [
+    "Legacy modernization toward microservices and cloud-native architectures; scalable multi-tenant SaaS design.",
+    "CI/CD and Infrastructure as Code using Azure DevOps, GitHub Actions, Terraform, and ARM templates.",
+    "Secure REST API ecosystems using OAuth2/JWT, API versioning, and enterprise integration patterns.",
+    "Event-driven and distributed processing using Kafka, RabbitMQ, Azure Service Bus, and Redis.",
   ],
-  "education": [
-    {
-      "degree": "Bachelor of Science in Information Technology",
-      "institution": "Annamalai University",
-      "year": 2018
-    },
-    {
-      "degree": "Diploma in Computer Science and Engineering",
-      "institution": "SGECES Rural Polytechnic",
-      "year": 1999
-    }
+  certifications: [
+    "AZ-900: Microsoft Azure Fundamentals",
+    "Product Owner Accredited Certification",
+    "Scrum Master Accredited Certification",
   ],
-  "workExperience": [
+  education: [
     {
-      "company": "Emirates NBD (ENBD)",
-      "location": "Dubai",
-      "role": "Solution Architect",
-      "duration": "2023 - 2025",
-      "responsibilities": [
-        "Designed enterprise banking architecture aligned with digital transformation initiatives",
-        "Led API-first microservices strategy for banking platforms",
-        "Implemented cloud-native solutions with strong DevSecOps practices",
-        "Collaborated with cross-functional stakeholders across business and technology teams",
-        "Ensured scalability, security and compliance across financial systems"
-      ]
+      degree: "B.Sc. Information Technology",
+      institution: "Annamalai University",
+      year: 2018,
     },
     {
-      "company": "HCL Technologies",
-      "location": "Dubai",
-      "role": "Technical Lead",
-      "duration": "Feb 2023 - Jun 2023"
+      degree: "Diploma, Computer Science & Engineering",
+      institution: "SGECES Rural Polytechnic",
+      year: 1999,
+    },
+  ],
+  workExperience: [
+    {
+      company: "Freelancing",
+      role: "Solution Architect / Full Stack Developer",
+      duration: "Oct 2024 – Jun 2026",
+      responsibilities: [
+        "Designed cloud-native SaaS and enterprise application architectures using Azure/AWS, Node.js, React.js/Next.js, TypeScript, .NET, REST APIs, containers, and microservice patterns.",
+        "Delivered end-to-end solutions spanning frontend applications, backend services, secure API integrations, authentication, third-party integrations, and deployment.",
+        "Implemented and improved delivery workflows using Azure DevOps, GitHub Actions, Docker, Kubernetes, and Terraform.",
+        "Led architecture reviews, legacy modernization, performance optimization, technical planning, and engineering mentoring.",
+      ],
     },
     {
-      "company": "Dubai Technologies / Camion",
-      "location": "Dubai",
-      "role": "Technical Lead",
-      "duration": "Aug 2022 - Nov 2022"
+      company: "D4 Insight",
+      role: "Solution Architect",
+      duration: "May 2024 – Oct 2024",
+      responsibilities: [
+        "Designed scalable and secure Azure cloud architectures and enterprise application solutions.",
+        "Built RESTful APIs with versioning and OAuth-based authentication; integrated services using Docker and Kubernetes.",
+        "Implemented Azure DevOps CI/CD automation and improved PostgreSQL data design and application performance.",
+        "Mentored engineers on architecture, SOLID principles, design patterns, and secure coding.",
+      ],
     },
     {
-      "company": "Exponent Technology Solutions",
-      "role": "Solution Architect",
-      "duration": "Feb 2021 - Jan 2022"
+      company: "HCL Tech",
+      role: "Solution Architect",
+      duration: "Mar 2023 – Jul 2023",
+      responsibilities: [
+        "Designed highly available applications using Azure Functions and Azure App Services.",
+        "Managed Azure infrastructure as code using Terraform and ARM templates.",
+        "Implemented event-driven processing with RabbitMQ and Azure Service Bus.",
+        "Developed .NET Core backend services and secure OAuth-based API integrations.",
+      ],
     },
     {
-      "company": "FAB / Virtusa",
-      "role": "Solution Architect",
-      "duration": "Nov 2020 - Feb 2021"
+      company: "Dubai Technologies",
+      role: "Solution Architect",
+      duration: "Aug 2022 – Nov 2022",
+      responsibilities: [
+        "Architected scalable Azure solutions and containerized services aligned with security and performance requirements.",
+        "Led API design and integration, and established monitoring, logging, Git, and database optimization practices.",
+      ],
     },
     {
-      "company": "GEMS Education",
-      "role": "Solution Architect",
-      "duration": "Jul 2020 - Nov 2020"
+      company: "Exponent Technology Solutions",
+      role: "Solution Architect",
+      duration: "Feb 2021 – Jan 2022",
+      responsibilities: [
+        "Led cloud application architecture, scalable REST APIs, microservices, and PostgreSQL persistence/query optimization.",
+        "Applied event-driven architecture, secure authentication/MFA, testing strategies, and architecture documentation.",
+      ],
     },
     {
-      "company": "Emirates Airlines (via AIQU)",
-      "role": "Senior Solution Architect",
-      "duration": "Feb 2020 - May 2020"
+      company: "Virtusa / First Abu Dhabi Bank",
+      role: "Lead Solution Consultant",
+      duration: "Nov 2020 – Feb 2021",
+      responsibilities: [
+        "Developed enterprise middleware and integration solutions, implemented Redis caching, and supported legacy-to-cloud modernization.",
+        "Optimized data models and delivered engineering workshops and technical guidance.",
+      ],
     },
     {
-      "company": "Candela Labs",
-      "role": "Lead Product Engineer (Solution Architect)",
-      "duration": "Oct 2017 - Jun 2018"
+      company: "GEMS Education",
+      role: "Solution Architect",
+      duration: "Jul 2020 – Nov 2020",
+      responsibilities: [
+        "Architected scalable, secure cloud solutions and implemented RESTful services and API governance.",
+        "Collaborated with UX/UI teams and performed application performance tuning and code reviews.",
+      ],
     },
     {
-      "company": "UST Global",
-      "role": "Associate Software Architect",
-      "duration": "Apr 2017 - Oct 2017"
+      company: "AIQU / Emirates Airlines",
+      role: "Solution Architect",
+      duration: "Feb 2020 – May 2020",
+      responsibilities: [
+        "Designed and integrated APIs for enterprise in-flight entertainment systems with security controls for passenger data.",
+        "Implemented automated API testing and translated business requirements into technical specifications.",
+      ],
     },
     {
-      "company": "HCL Technologies",
-      "role": "Technical Architect",
-      "duration": "Jan 2015 - Apr 2017"
+      company: "Candela Labs",
+      role: "Lead Product Engineer",
+      duration: "Oct 2017 – Jun 2018",
+      responsibilities: [
+        "Directed enterprise product development, architecture reviews, product roadmaps, and Agile delivery across development and QA.",
+      ],
     },
     {
-      "company": "Iron Mountain",
-      "role": "Tech Lead",
-      "duration": "Mar 2012 - Jul 2014"
+      company: "UST Global",
+      role: "Technical Architect",
+      duration: "Apr 2017 – Oct 2017",
+      responsibilities: [
+        "Designed enterprise solutions, mentored teams adopting microservices, conducted architecture and performance reviews, and implemented DevOps practices.",
+      ],
     },
     {
-      "company": "Ignis Technology Solutions",
-      "role": "Team Lead",
-      "duration": "Jun 2010 - Feb 2012"
+      company: "HCL Technologies",
+      role: "Technical Architect",
+      duration: "Jan 2015 – Apr 2017",
+      responsibilities: [
+        "Designed scalable enterprise applications using microservices and secure third-party APIs; supported cloud cost optimization and security practices.",
+      ],
     },
     {
-      "company": "Quadwave Consulting",
-      "role": "Senior Software Engineer",
-      "duration": "Jan 2010 - Jun 2010"
+      company: "Iron Mountain",
+      role: "Technical Lead",
+      duration: "Mar 2012 – Jul 2014",
+      responsibilities: [
+        "Led developers delivering secure document-management systems; applied Agile practices, performance reviews, and technical training.",
+      ],
     },
     {
-      "company": "Misys",
-      "role": "Senior Software Engineer",
-      "duration": "Jan 2009 - Jul 2009"
+      company: "Earlier Career",
+      role: "Senior Software Engineer / Software Engineer",
+      duration: "Apr 2005 – Feb 2012",
+      responsibilities: [
+        "Developed enterprise, healthcare, banking, document-management, and web applications using ASP.NET, C#, VB6, JavaScript, HTML/CSS, ADO.NET, and SQL Server across the software development lifecycle.",
+      ],
     },
-    {
-      "company": "ScribeTech India",
-      "role": "Senior Software Engineer",
-      "duration": "Aug 2008 - Nov 2008"
-    },
-    {
-      "company": "ACS (A Xerox Company)",
-      "role": "Senior Software Engineer",
-      "duration": "Apr 2007 - Aug 2008"
-    },
-    {
-      "company": "AXA Business Services",
-      "role": "Senior Software Engineer",
-      "duration": "May 2006 - May 2007"
-    },
-    {
-      "company": "Zenith Software",
-      "role": "Software Engineer",
-      "duration": "Nov 2005 - Apr 2006"
-    },
-    {
-      "company": "Convergent Communications",
-      "role": "Web Developer",
-      "duration": "Apr 2005 - Nov 2005"
-    }
-  ]
+  ],
 };
