@@ -1,0 +1,49 @@
+NIKHIL JAHAGIRDAR
+FULL STACK ENGINEER | SOLUTION ARCHITECT | CLOUD-NATIVE ENGINEERING
+
+Bengaluru, India
+Email: nikhil.jahagirdar@gmail.com
+Phone: +91 99005 79940
+GitHub: https://github.com/nikhiljahagirdar
+Availability: Open to remote opportunities
+
+PROFESSIONAL SUMMARY
+Full Stack Engineer and Solution Architect with 20+ years of software engineering experience building and modernizing enterprise applications, APIs, microservices and cloud-native platforms. Hands-on expertise across React.js, Next.js, Node.js, TypeScript, REST APIs, Docker, Kubernetes/AKS, Azure, Azure DevOps, GitHub Actions, Terraform, PostgreSQL, SQL Server, MongoDB, Redis, Kafka and RabbitMQ. Experienced in scalable distributed systems, event-driven architectures, secure API integrations, CI/CD automation, cloud modernization, performance optimization and production-oriented SaaS solutions. Additional backend experience with .NET/.NET Core, C#, Spring Boot/Java, Python and FastAPI.
+
+CORE TECHNICAL SKILLS
+Frontend: React.js, Next.js, TypeScript, JavaScript/ES6, Redux, Vite, Angular, HTML5, CSS3, React Native
+Backend: Node.js, NestJS, Express.js, REST APIs, GraphQL, .NET, .NET Core, C#, Spring Boot/Java, Python, FastAPI
+Cloud: Microsoft Azure, AKS, Azure Functions, App Services, Azure SQL, Key Vault, Service Bus, AWS
+Cloud-native & DevOps: Kubernetes, Docker, Terraform, ARM Templates, Azure DevOps, GitHub Actions, Jenkins, CI/CD
+Architecture: Microservices, distributed systems, event-driven architecture, API integration, system design, Clean Architecture, SOLID, DDD
+Messaging & Data: Kafka, RabbitMQ, Azure Service Bus, AWS SQS, Redis, PostgreSQL, SQL Server, MongoDB
+Security & Quality: OAuth2, JWT, SAML, OWASP, secure API design, MFA, automated testing, code reviews, observability
+
+SELECTED EXPERIENCE
+Freelance / Product Engineering | Solution Architect / Full Stack Developer | Oct 2024 – Jun 2026
+Designed cloud-native architectures and production-oriented SaaS platforms using Azure, AWS, Node.js, React.js, Next.js, TypeScript, .NET, REST APIs, Docker, microservices and DevOps practices. Delivered full-stack applications, secure APIs, authentication, third-party/payment integrations, CI/CD, infrastructure as code, monitoring and production deployment practices.
+
+D4 Insight | Solution Architect | May 2024 – Oct 2024
+Led architecture decisions for cloud-native enterprise applications, solution designs, API contracts, integration patterns, relational data models, secure REST APIs, OAuth2/JWT, PostgreSQL optimization, Docker/Kubernetes and Azure DevOps delivery.
+
+HCL Tech | Solution Architect | Mar 2023 – Jul 2023
+Designed Azure application and backend architectures, Infrastructure as Code using Terraform and ARM templates, asynchronous workflows with RabbitMQ and Azure Service Bus, and secure enterprise API integrations.
+
+Earlier experience includes technical architecture, technical leadership and software engineering roles across enterprise product, document-management, integration and application modernization initiatives.
+
+SELECTED PRODUCT WORK
+Fleet & Mobility SaaS — Multi-tenant fleet operations, vehicle inventory, bookings, maintenance, billing and analytics.
+AI Appointment Setter — Voice-first appointment workflows with conversational AI, speech services and tenant workspaces.
+Stripe Solo — Multi-account Stripe operations, subscription management and billing synchronization.
+Document AI & RAG — Document ingestion, retrieval and question-answering workflows.
+
+EDUCATION
+Bachelor of Science, Information Technology — Annamalai University, 2018
+Diploma, Computer Science and Engineering — SGECES Rural Polytechnic, 1999
+
+CERTIFICATIONS
+AZ-900: Microsoft Azure Fundamentals
+Product Owner Accredited Certification — International Scrum Institute
+Scrum Master Accredited Certification — International Scrum Institute
+
+Portfolio: https://github.com/nikhiljahagirdar
