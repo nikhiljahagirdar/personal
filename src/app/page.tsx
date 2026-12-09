@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowDownRight, ArrowRight, ArrowUpRight, BriefcaseBusiness, Check,
   ChevronRight, Download, ExternalLink, Github, GraduationCap, Mail,
@@ -47,6 +48,7 @@ export default function HomePage() {
   const [filter, setFilter] = useState<(typeof filters)[number]>("All");
   const [activeCvTab, setActiveCvTab] = useState<CvTab>("profile");
   const [menuOpen, setMenuOpen] = useState(false);
+  const reduceMotion = useReducedMotion();
   const visibleProjects = useMemo(() => filter === "All" ? projects : projects.filter((p) => p.group === filter), [filter]);
 
   function sendMessage(event: React.FormEvent<HTMLFormElement>) {
@@ -66,7 +68,7 @@ export default function HomePage() {
   return (
     <div className={darkMode ? "dark" : ""}>
       <main className="min-h-screen overflow-x-hidden bg-[#fbfaf7] font-sans text-slate-900 transition-colors duration-300 dark:bg-[#0b1020] dark:text-slate-100">
-        <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-[#fbfaf7]/90 backdrop-blur-xl dark:border-slate-800 dark:bg-[#0b1020]/90 print:hidden">
+        <motion.header initial={reduceMotion ? false : { y: -24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.55, ease: "easeOut" }} className="sticky top-0 z-50 border-b border-slate-200/80 bg-[#fbfaf7]/90 backdrop-blur-xl dark:border-slate-800 dark:bg-[#0b1020]/90 print:hidden">
           <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
             <a href="#home" onClick={closeMenu} className="group flex items-center gap-3">
               <span className="grid size-10 place-items-center rounded-xl bg-slate-950 text-sm font-bold tracking-tight text-white shadow-sm dark:bg-blue-500 dark:text-slate-950">NJ</span>
@@ -84,9 +86,9 @@ export default function HomePage() {
               <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen} className="grid size-10 place-items-center rounded-xl border border-slate-200 text-slate-700 dark:border-slate-700 dark:text-slate-200 md:hidden print:hidden">{menuOpen ? <X size={18} /> : <Menu size={18} />}</button>
             </div>
           </div>
-        </header>
+        </motion.header>
 
-        <section id="home" className="relative isolate overflow-hidden border-b border-slate-200 dark:border-slate-800 print:hidden">
+        <motion.section initial={reduceMotion ? false : { opacity: 0, y: 26 }} whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.65, ease: "easeOut" }} id="home" className="relative isolate overflow-hidden border-b border-slate-200 dark:border-slate-800 print:hidden">
           <div className="pointer-events-none absolute -right-32 -top-40 -z-10 size-[580px] rounded-full bg-blue-200/40 blur-3xl dark:bg-blue-900/20" />
           <div className="pointer-events-none absolute -bottom-48 left-1/4 -z-10 size-[440px] rounded-full bg-violet-100/70 blur-3xl dark:bg-indigo-950/40" />
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-20 sm:px-8 md:pb-28 md:pt-28 lg:grid-cols-[1.1fr_.9fr] lg:px-12">
@@ -100,17 +102,17 @@ export default function HomePage() {
               </div>
               <div className="mt-12 flex flex-wrap items-center gap-x-7 gap-y-3 border-t border-slate-200 pt-6 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500 dark:border-slate-800 dark:text-slate-400"><span className="inline-flex items-center gap-2"><MapPin size={13} /> India</span><span>18+ years in engineering</span><span>Remote & global opportunities</span></div>
             </div>
-            <div className="relative mx-auto flex aspect-square w-full max-w-[470px] items-center justify-center">
-              <div className="absolute inset-[8%] rounded-full border border-blue-200 dark:border-blue-900" />
-              <div className="absolute inset-[17%] rounded-full border border-dashed border-slate-300 dark:border-slate-700" />
+            <motion.div initial={reduceMotion ? false : { opacity: 0, scale: 0.88, rotate: -5 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: 0.9, delay: 0.2, ease: "easeOut" }} className="relative mx-auto flex aspect-square w-full max-w-[470px] items-center justify-center">
+              <motion.div animate={reduceMotion ? undefined : { rotate: 360 }} transition={{ duration: 55, repeat: Infinity, ease: "linear" }} className="absolute inset-[8%] rounded-full border border-blue-200 dark:border-blue-900" />
+              <motion.div animate={reduceMotion ? undefined : { rotate: -360 }} transition={{ duration: 42, repeat: Infinity, ease: "linear" }} className="absolute inset-[17%] rounded-full border border-dashed border-slate-300 dark:border-slate-700" />
               <div className="absolute inset-[27%] rounded-full bg-gradient-to-br from-blue-100 via-white to-violet-100 shadow-[0_25px_90px_-35px_rgba(37,99,235,0.35)] dark:from-blue-950 dark:via-slate-900 dark:to-violet-950" />
               <div className="relative flex size-44 flex-col items-center justify-center rounded-full border border-white/80 bg-white/80 shadow-2xl shadow-blue-900/10 backdrop-blur dark:border-slate-700 dark:bg-slate-900/90 sm:size-52"><span className="text-6xl font-extrabold tracking-[-0.09em] text-slate-900 dark:text-white">NJ</span><span className="mt-3 text-[9px] font-bold uppercase tracking-[0.2em] text-blue-700 dark:text-blue-300">Design · Build · Evolve</span></div>
               <div className="absolute right-[4%] top-[18%] rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-lg shadow-slate-900/5 dark:border-slate-700 dark:bg-slate-900"><span className="block text-[9px] font-bold uppercase tracking-widest text-slate-400">Focus</span><span className="mt-1 block text-xs font-semibold text-slate-800 dark:text-slate-100">Architecture + AI</span></div>
               <div className="absolute bottom-[15%] left-[1%] rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-lg shadow-slate-900/5 dark:border-slate-700 dark:bg-slate-900"><span className="block text-[9px] font-bold uppercase tracking-widest text-slate-400">Experience</span><span className="mt-1 block text-xs font-semibold text-slate-800 dark:text-slate-100">18+ years</span></div>
-              <span className="absolute left-[14%] top-[17%] size-3 rounded-full bg-blue-500 ring-8 ring-blue-500/10" /><span className="absolute bottom-[20%] right-[12%] size-2.5 rounded-full bg-violet-500 ring-8 ring-violet-500/10" />
+              <motion.span animate={reduceMotion ? undefined : { y: [0, -10, 0], scale: [1, 1.12, 1] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }} className="absolute left-[14%] top-[17%] size-3 rounded-full bg-blue-500 ring-8 ring-blue-500/10" /><motion.span animate={reduceMotion ? undefined : { y: [0, 9, 0], scale: [1, 0.9, 1] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }} className="absolute bottom-[20%] right-[12%] size-2.5 rounded-full bg-violet-500 ring-8 ring-violet-500/10" />
             </div>
           </div>
-        </section>
+        </motion.section>
 
         <section className="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/60 print:hidden">
           <div className="mx-auto grid max-w-7xl grid-cols-2 gap-7 px-5 py-8 sm:px-8 md:grid-cols-4 lg:px-12">
@@ -122,10 +124,10 @@ export default function HomePage() {
           <SectionLabel number="01">Selected work</SectionLabel>
           <div className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end"><h2 className="text-4xl font-bold leading-tight tracking-[-0.055em] text-slate-950 sm:text-5xl dark:text-white">Ideas turned into<br/><span className="text-slate-400 dark:text-slate-500">working systems.</span></h2><p className="max-w-md text-sm leading-7 text-slate-600 dark:text-slate-300">A selection of product builds and engineering initiatives across SaaS, AI and cloud architecture. Explore the code and repositories.</p></div>
           <div className="mb-7 flex flex-wrap gap-2">{filters.map((item) => <button key={item} onClick={() => setFilter(item)} className={filter === item ? "rounded-full bg-slate-950 px-4 py-2.5 text-xs font-semibold text-white dark:bg-blue-500 dark:text-slate-950" : "rounded-full border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-slate-600 transition hover:border-blue-300 hover:text-blue-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-blue-500"}>{item}<span className="ml-2 opacity-60">{item === "All" ? projects.length : projects.filter(p => p.group === item).length}</span></button>)}</div>
-          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">{visibleProjects.map((p) => { const Icon = p.icon; return <article key={p.id} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-900/5 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-900">
+          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">{visibleProjects.map((p, index) => { const Icon = p.icon; return <motion.article key={p.id} initial={reduceMotion ? false : { opacity: 0, y: 22, scale: 0.98 }} whileInView={reduceMotion ? undefined : { opacity: 1, y: 0, scale: 1 }} viewport={{ once: true, amount: 0.18 }} transition={{ duration: 0.5, delay: reduceMotion ? 0 : index * 0.08, ease: "easeOut" }} whileHover={reduceMotion ? undefined : { y: -7, scale: 1.015 }} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-900/5 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-900">
             <div className={"relative flex h-40 items-center justify-center overflow-hidden bg-gradient-to-br " + p.accent}><div className="absolute inset-0 bg-[linear-gradient(rgba(100,116,139,.18)_1px,transparent_1px),linear-gradient(90deg,rgba(100,116,139,.18)_1px,transparent_1px)] bg-[size:24px_24px] opacity-30" /><div className="grid size-20 place-items-center rounded-2xl border border-white/70 bg-white/70 text-slate-800 shadow-lg backdrop-blur transition group-hover:scale-105 dark:border-white/10 dark:bg-slate-900/70 dark:text-white"><Icon size={34} strokeWidth={1.5} /></div><span className="absolute left-5 top-4 text-[10px] font-bold tracking-[0.15em] text-slate-500/80">{p.id} / 06</span><span className="absolute bottom-4 right-5 text-[9px] font-bold uppercase tracking-[0.16em] text-slate-500/80">{p.group}</span></div>
             <div className="p-6"><h3 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">{p.title}</h3><p className="mt-3 min-h-[72px] text-sm leading-6 text-slate-600 dark:text-slate-300">{p.text}</p><div className="mt-5 flex flex-wrap gap-2">{p.stack.map(t => <span key={t} className="rounded-md bg-slate-100 px-2.5 py-1.5 text-[10px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">{t}</span>)}</div><a href={p.url} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 border-t border-slate-100 pt-4 text-xs font-bold text-blue-700 transition group-hover:gap-3 dark:border-slate-800 dark:text-blue-300">Explore repository <ExternalLink size={13}/></a></div>
-          </article>; })}</div>
+          </motion.article>; })}</div>
         </section>
 
         <section id="about" className="border-y border-slate-200 bg-[#f1f4f9] dark:border-slate-800 dark:bg-slate-900/60 print:hidden">
